@@ -1,0 +1,13 @@
+UNIVerify sample test cases
+==========================
+
+1) Similar-to-notice test:
+The university will hold regular classes on Monday. Students should follow their normal timetable.
+Expected: Possible match (depending on current date and stored notice).
+
+2) Unrelated text:
+The moon is made of cheese and the campus has moved to Mars.
+Expected: Unverified.
+
+3) Important caution:
+A similar message is not automatically genuine. Check the official source and reference code.
